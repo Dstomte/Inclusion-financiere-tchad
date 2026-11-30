@@ -21,7 +21,7 @@ Sur ce site, vous trouverez les avancées de mes recherches, organisées comme s
 📚 Revue de littérature : Synthèse des travaux sur la fintech en Afrique subsaharienne.
 📊 Données : Sources et analyses descriptives sur le Tchad.
 📝 Modèles : Formulations mathématiques des jeux étudiés.
-💡Notes & Idées** : Réflexions sur l'économie du développement.
+💡Notes & Idées: Réflexions sur l'économie du développement.
 
 ## 📫 Contact
 N'hésitez pas à me contacter pour échanger sur ces thématiques, partager des données ou discuter de modélisation économique.
