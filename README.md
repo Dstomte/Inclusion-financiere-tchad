@@ -1,9 +1,9 @@
 Bienvenue sur l'espace de recherche dédié à l'analyse des dynamiques d'inclusion financière au Tchad. 
 
-À propos de l'auteur
+##À propos de l'auteur
 Étudiant en économie (en formation). Passionné par l'économie du développement, la finance, les technologies financières (Fintech) et la modélisation mathématique des comportements stratégiques. Ce site est la vitrine de mon projet de recherche personnel.
 
-Le Projet : Objectifs et Contexte
+##Le Projet : Objectifs et Contexte
 Le Tchad, comme de nombreux pays du Sahel, fait face à un paradoxe : une pénétration rapide du téléphone mobile (et du Mobile Money comme Airtel Money et Moov Money) coexiste avec un faible taux de bancarisation traditionnelle et un secteur informel très développé.
 
 L'objectif de ce projet est de comprendre les freins à l'adoption massive des services financiers digitaux. Pourquoi les populations non bancarisées hésitent-elles ? Quels sont les jeux d'acteurs entre les banques, les opérateurs télécoms et les usagers ?
