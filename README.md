@@ -26,4 +26,3 @@ Sur ce site, vous trouverez les avancées de mes recherches, organisées comme s
 ## 📫 Contact
 N'hésitez pas à me contacter pour échanger sur ces thématiques, partager des données ou discuter de modélisation économique.
 Email : idstomte@gmail.com
-GitHub:
